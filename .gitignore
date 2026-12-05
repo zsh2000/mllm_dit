@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+wandb/
+runs/
+outputs/
+datasets/*
+!datasets/dreambench_singleip.json
+!datasets/multimodal_reasoning.json
+!datasets/reasoning/
+*.safetensors
+*.pt
+*.bin
+
+.ruff_cache/
+weights/

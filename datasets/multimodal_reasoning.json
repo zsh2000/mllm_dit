@@ -1,0 +1,2282 @@
+[
+  {
+    "prompt": "a dog wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png"
+    ]
+  },
+  {
+    "prompt": "a dog in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png"
+    ]
+  },
+  {
+    "prompt": "a dog in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_335.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_336.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_337.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_338.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_339.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_340.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_341.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_342.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_343.png"
+    ]
+  },
+  {
+    "prompt": "a cat in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_344.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_385.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_386.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_387.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_388.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_389.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_390.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_391.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_392.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_393.png"
+    ]
+  },
+  {
+    "prompt": "a cat in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_394.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_335.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_336.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_337.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_338.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_339.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_340.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_341.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_342.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_343.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_344.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_385.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_386.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_387.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_388.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_389.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_390.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_391.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_392.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_393.png"
+    ]
+  },
+  {
+    "prompt": "a rabbit in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_394.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_335.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_336.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_337.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_338.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_339.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_340.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_341.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_342.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_343.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_344.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_385.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_386.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_387.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_388.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_389.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_390.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_391.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_392.png"
+    ]
+  },
+  {
+    "prompt": "an elephant wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_393.png"
+    ]
+  },
+  {
+    "prompt": "an elephant in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_394.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_335.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_336.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_337.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_338.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_339.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_340.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_341.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_342.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_343.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_344.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_385.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_386.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_387.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_388.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_389.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_390.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_391.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_392.png"
+    ]
+  },
+  {
+    "prompt": "a mouse wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_393.png"
+    ]
+  },
+  {
+    "prompt": "a mouse in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_394.png"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png",
+      "dreambooth/dataset/dog/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png",
+      "dreambooth/dataset/dog2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png",
+      "dreambooth/dataset/dog3/05.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png",
+      "dreambooth/dataset/dog5/00.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png",
+      "dreambooth/dataset/dog6/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png",
+      "dreambooth/dataset/dog7/01.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_160.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_161.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_162.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_163.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_164.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_165.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_166.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_167.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_168.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_169.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_185.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_186.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_187.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_188.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_189.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_190.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_191.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_192.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_193.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a dog in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_194.png",
+      "dreambooth/dataset/dog8/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_335.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_336.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_337.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_338.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_339.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_340.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_341.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_342.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_343.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_344.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_385.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_386.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_387.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_388.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_389.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_390.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_391.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_392.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_393.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_394.png",
+      "dreambooth/dataset/cat/04.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_335.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_336.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_337.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_338.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_339.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_340.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_341.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_342.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_343.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_344.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a red hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_385.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a santa hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_386.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a rainbow scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_387.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_388.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_389.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_390.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_391.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing pink glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_392.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a yellow shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_393.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat in a purple wizard outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_394.png",
+      "dreambooth/dataset/cat2/02.jpg"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_285.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a hat",
+    "image_paths": [
+      "reasoning/uso/eval_gen_286.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a scarf",
+    "image_paths": [
+      "reasoning/uso/eval_gen_287.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a black top hat and a monocle",
+    "image_paths": [
+      "reasoning/uso/eval_gen_288.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a chef outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_289.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a firefighter outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_290.png"
+    ]
+  },
+  {
+    "prompt": "a cat in a police outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_291.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing glasses",
+    "image_paths": [
+      "reasoning/uso/eval_gen_292.png"
+    ]
+  },
+  {
+    "prompt": "a cat wearing a shirt",
+    "image_paths": [
+      "reasoning/uso/eval_gen_293.png"
+    ]
+  },
+  {
+    "prompt": "a cat in an outfit",
+    "image_paths": [
+      "reasoning/uso/eval_gen_294.png"
+    ]
+  }
+]
